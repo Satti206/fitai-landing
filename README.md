@@ -113,7 +113,11 @@ npm run preview
 
 ---
 
-## Деплой на Vercel
+## Деплой
+
+Проект задеплоен на Vercel с автоматическим деплоем при каждом пуше в ветку `main`.
+
+🔗 [https://finance-tracker-landing.vercel.app](https://finance-tracker-landing.vercel.app)
 
 ```bash
 # Установи Vercel CLI
@@ -122,8 +126,6 @@ npm i -g vercel
 # Деплой
 vercel --prod
 ```
-
-Или подключи репозиторий через [vercel.com](https://vercel.com) — Vercel автоматически определит Vite и настроит билд.
 
 ---
 
