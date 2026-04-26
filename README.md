@@ -117,7 +117,7 @@ npm run preview
 
 Проект задеплоен на Vercel с автоматическим деплоем при каждом пуше в ветку `main`.
 
-🔗 [https://finance-tracker-landing.vercel.app](https://finance-tracker-landing.vercel.app)
+🔗 https://ai-workout-landing.vercel.app
 
 ```bash
 # Установи Vercel CLI
